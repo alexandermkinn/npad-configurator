@@ -2,7 +2,7 @@
 
 A single-page configurator for the npad macropad (a [momokai Aurora](https://github.com/qmk/qmk_firmware/tree/master/keyboards/momokai/aurora) running QMK/VIA, USB ID `69F9:0009`). It shows a 3D model of the npad that reacts as you press keys and turn the knob, and once the npad is connected it remaps keys, edits macros and lighting, and saves or loads layouts.
 
-Live at **https://npad.ngrok.dev**, deployed with ngrok Ship.
+Live at **https://npad-configurator.ngrok.app**, deployed with ngrok Ship.
 
 <img width="1624" height="1062" alt="Screenshot 2026-10-11 at 1 38 56 PM" src="https://github.com/user-attachments/assets/d410de81-e89e-40da-b33d-a417ba5b2538" />
 <img width="1624" height="1062" alt="Screenshot 2026-10-11 at 1 38 40 PM" src="https://github.com/user-attachments/assets/1ae6697d-49c9-4150-9a1b-7c7bb8d02dae" />
